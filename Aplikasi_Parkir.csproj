@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4F3EB489-BE16-4607-9CF0-9E0AD642D808}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Aplikasi_Parkir</RootNamespace>
+    <AssemblyName>Aplikasi_Parkir</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Connect.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDenda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDenda.Designer.cs">
+      <DependentUpon>FormDenda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGate.Designer.cs">
+      <DependentUpon>FormGate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGateIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGateIn.Designer.cs">
+      <DependentUpon>FormGateIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGateOut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGateOut.Designer.cs">
+      <DependentUpon>FormGateOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMenuUtama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMenuUtama.Designer.cs">
+      <DependentUpon>FormMenuUtama.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPengguna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPengguna.Designer.cs">
+      <DependentUpon>FormPengguna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTarif.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTarif.Designer.cs">
+      <DependentUpon>FormTarif.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_GateReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_GateReport.Designer.cs">
+      <DependentUpon>Form_GateReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_KendaraanDenda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_KendaraanDenda.Designer.cs">
+      <DependentUpon>Form_KendaraanDenda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_LogParkir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_LogParkir.Designer.cs">
+      <DependentUpon>Form_LogParkir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_SignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_SignUp.Designer.cs">
+      <DependentUpon>Form_SignUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Kendaraan_Denda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Kendaraan_Denda.Designer.cs">
+      <DependentUpon>Kendaraan_Denda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="User_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Search.Designer.cs">
+      <DependentUpon>User_Search.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDenda.resx">
+      <DependentUpon>FormDenda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGate.resx">
+      <DependentUpon>FormGate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGateIn.resx">
+      <DependentUpon>FormGateIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGateOut.resx">
+      <DependentUpon>FormGateOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMenuUtama.resx">
+      <DependentUpon>FormMenuUtama.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPengguna.resx">
+      <DependentUpon>FormPengguna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTarif.resx">
+      <DependentUpon>FormTarif.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_GateReport.resx">
+      <DependentUpon>Form_GateReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_KendaraanDenda.resx">
+      <DependentUpon>Form_KendaraanDenda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_LogParkir.resx">
+      <DependentUpon>Form_LogParkir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_SignUp.resx">
+      <DependentUpon>Form_SignUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Kendaraan_Denda.resx">
+      <DependentUpon>Kendaraan_Denda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="User_Search.resx">
+      <DependentUpon>User_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\portal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign up icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign up icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Parkir masuk.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Garmbar Parkir.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
